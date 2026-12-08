@@ -49,8 +49,10 @@ $adb = "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
 
 ## Запуск в Nox
 
-Nox (Android 7/9, x86 + ARM-трансляция) подбирает `armeabi-v7a`-версию
-`libscplugin.so` — она проверена: тот же `JNI_OnLoad`/`RegisterNatives` для `xaif/i`.
+Nox использует ARM-трансляцию. Проверено на запущенном Nox Android 9:
+процесс x86_64, библиотека `arm64-v8a` под Houdini. Выбранная ABI зависит
+от экземпляра Nox; не следует считать, что всегда используется `armeabi-v7a`.
+Фактический порт смотрите через `nox_adb.exe devices -l` (при проверке — `62025`).
 
 ```powershell
 $nadb = "D:\Program Files\Nox\bin\nox_adb.exe"   # или platform-tools adb
@@ -72,7 +74,27 @@ shell — держите фоновый цикл `connect`+`forward` (или п�
 ```powershell
 curl.exe http://127.0.0.1:8799/health     # → ok
 curl.exe http://127.0.0.1:8799/key        # → key64
+node smoke-test.mjs                     # из att-app: /f + /b, повторы и параллельные запросы
 ```
+
+`/health` проверяет только HTTP-сервер. Полная локальная проверка —
+`smoke-test.mjs`: четыре формы входного protobuf, 12 пар payload/подпись,
+проверка base64 и доступности сервера после запросов. Внешних запросов к Snapchat нет.
+
+## Java-зависимости нативной библиотеки
+
+`libscplugin.so` ищет через JNI не только `xaif.i`, но и
+`com.snap.framework.misc.AppContext.get()` и методы `a()` в `ln.czws`,
+`rsv.het`, `wasf.bcj`, `yak.aqt`, `boxo.iv`. Без этих классов инициализация
+JNI-кэша не завершается; `/f` падает на пустом method ID
+(`SIGSEGV` в `GetMethodShorty` / Houdini).
+
+`AppContext` зарегистрирован как Application и возвращает настоящий контекст
+att-app. Остальные callbacks представляют отсутствующее состояние Snapchat:
+идентификатор установки и геолокация — `null`, два runtime-счётчика — `0`,
+снимок сенсоров — пустой массив. Это минимальная совместимость для отдельного
+приложения, а не воспроизведение состояния установленного Snapchat.
+Успешные `/f` и `/b` не доказывают, что Snapchat примет полученную attestation.
 
 ## Состав
 
