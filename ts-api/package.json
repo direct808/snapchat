@@ -1,0 +1,33 @@
+{
+  "name": "snapchat-registration-api",
+  "version": "0.1.0",
+  "description": "TypeScript-клиент потока регистрации в Snapchat (Janus API), по реверсу APK 14.33.1.0",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": "./dist/src/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "example": "tsx example.ts",
+    "live": "tsx live-register.ts",
+    "probe14": "tsx probe14.ts"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "undici": "^8.14.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  }
+}

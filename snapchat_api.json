@@ -1,0 +1,1598 @@
+{
+ "source_apk": "snapchat-14.33.1.0-5play.apk",
+ "extraction": {
+  "jadx": "1.4.7 (72523 classes)",
+  "native_lib": "lib/arm64-v8a/libclient.so",
+  "valdi_modules": 655
+ },
+ "grpc_services": {
+  "AuraPlaceSearch": {
+   "methods": [],
+   "hosts": [
+    "aws.api.snapchat.com:443"
+   ]
+  },
+  "Bcom.snapchat.deeplink.decoding.ShortlinkDecoding": {
+   "methods": [
+    "DecodeRawLinkOnly"
+   ],
+   "hosts": []
+  },
+  "FamilyCenter": {
+   "methods": [],
+   "hosts": [
+    "aws.api.snapchat.com:443"
+   ]
+  },
+  "PayToPromoteService": {
+   "methods": [],
+   "hosts": [
+    "gcp.api.snapchat.com:443"
+   ]
+  },
+  "PayoutPaymentService": {
+   "methods": [],
+   "hosts": [
+    "us-east1-aws.api.snapchat.com"
+   ]
+  },
+  "PlacePickerService": {
+   "methods": [],
+   "hosts": [
+    "aws.api.snapchat.com"
+   ]
+  },
+  "PlaceTagsSpotlightService": {
+   "methods": [],
+   "hosts": [
+    "us-east1-aws.api.snapchat.com"
+   ]
+  },
+  "TransactionalEmail": {
+   "methods": [],
+   "hosts": [
+    "gcp.api.snapchat.com:443"
+   ]
+  },
+  "X509Store.ATTRIBUTECERTIFICATE": {
+   "methods": [
+    "COLLECTION",
+    "LDAP"
+   ],
+   "hosts": []
+  },
+  "X509Store.CERTIFICATE": {
+   "methods": [
+    "COLLECTION",
+    "LDAP"
+   ],
+   "hosts": []
+  },
+  "X509Store.CERTIFICATEPAIR": {
+   "methods": [
+    "COLLECTION",
+    "LDAP"
+   ],
+   "hosts": []
+  },
+  "X509Store.CRL": {
+   "methods": [
+    "COLLECTION",
+    "LDAP"
+   ],
+   "hosts": []
+  },
+  "activity_center.countdowns.Countdowns": {
+   "methods": [
+    "GetClosestUpcomingCountdown",
+    "GetCountdowns",
+    "GetSharedCountdowns"
+   ],
+   "hosts": []
+  },
+  "com.snap.spectacles.ota.SpectaclesOtaService": {
+   "methods": [
+    "GetVersionSet"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.ads.notification.ProfileNotificationCRUDService": {
+   "methods": [
+    "GetActivityNotificationById",
+    "ListActivityNotificationCount",
+    "ListActivityNotifications",
+    "UpdateActivityNotificationsByIds"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.atlas.gw.AtlasGw": {
+   "methods": [
+    "AcceptTermsOfUse",
+    "GetBlockedUsers",
+    "GetFollowers",
+    "GetFriendsSaturnMetadata",
+    "GetFriendsUserScore",
+    "GetSnapchatterPublicInfo",
+    "GetUserIdByUsername",
+    "GetUserRecentlyActive",
+    "GetUserSaturnMetadata",
+    "InitializeMerlin",
+    "SetUserDisplayName",
+    "SyncFriendData"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.auth.proto.tivs.TivService": {
+   "methods": [
+    "InAppApproval",
+    "LogTivNotificationDisplayed",
+    "LogTivNotificationReceived"
+   ],
+   "hosts": [
+    "gcp.api.snapchat.com:443"
+   ]
+  },
+  "com.snapchat.auth.proto.tpa.ThirdPartyAccessService": {
+   "methods": [
+    "RecordThirdPartyAccessAction"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.auth.proto.user_sessions.AuthSessionManagementExternalService": {
+   "methods": [
+    "GetDevicesWithSessionsExternal",
+    "RevokeSessionsOnDeviceExternal"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.circumstances.ab.CmsAbService": {
+   "methods": [
+    "GetTargetingPropertyInfo2logPropertyNetworkAPICallf"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.circumstances.cms.CircumstancesCmsService": {
+   "methods": [
+    "GetConfig",
+    "GetConfigsByConfigIntIds"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.commerce.AccountInfoService": {
+   "methods": [
+    "AddNewShippingAddress",
+    "DeleteShippingAddress",
+    "GetAccountInfo",
+    "UpdateContactDetails",
+    "UpdateShippingAddress"
+   ],
+   "hosts": [
+    "gcp.api.snapchat.com:443"
+   ]
+  },
+  "com.snapchat.commerce.CommerceApiService": {
+   "methods": [
+    "GetProductInfo",
+    "GetStoreInfo",
+    "GetStoreProducts"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.commerce.OrderService": {
+   "methods": [
+    "AddNewBitmojiProductAsset",
+    "CreateNewCheckout",
+    "PayCheckout",
+    "UpdateCheckout"
+   ],
+   "hosts": [
+    "gcp.api.snapchat.com:443"
+   ]
+  },
+  "com.snapchat.deltaforce.external.DeltaForce": {
+   "methods": [
+    "ConditionalPut",
+    "DeltaSync",
+    "Update"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.item_favoriting.ItemFavoritingService": {
+   "methods": [
+    "AddFavorite",
+    "RemoveFavorite"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.item_views.ItemViewsService": {
+   "methods": [
+    "ClearViewedItems"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.measurement.surveys.inclusionpanel.SurveyService": {
+   "methods": [
+    "GetSurveyData",
+    "UpdateSurveyData"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.pie.trustsafety.proto.SafetyGatewayService": {
+   "methods": [
+    "GetVerdicts"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.shopping_profile.service.ShoppingProfileService": {
+   "methods": [
+    "DeleteShoppingProfile",
+    "GetFitFinderQuestionnaire",
+    "UpsertFitProfile"
+   ],
+   "hosts": []
+  },
+  "com.snapchat.showcase.wire.service.ShowcaseGrpcService": {
+   "methods": [
+    "GetCommercePage",
+    "GetItemDetailPage",
+    "GetItemRecommendations",
+    "GetItemVariantData",
+    "GetShowcase",
+    "GetSizeRecommendations",
+    "GetStoreMetadata",
+    "GetStoresForUser"
+   ],
+   "hosts": [
+    "gcp.api.snapchat.com:443"
+   ]
+  },
+  "games.auth.Auth": {
+   "methods": [
+    "GetCanvasToken",
+    "GetOIDCToken"
+   ],
+   "hosts": []
+  },
+  "games.auth.CameraKit": {
+   "methods": [
+    "GetGameCanvasToken"
+   ],
+   "hosts": []
+  },
+  "games.leaderboards.ClientLeaderboards": {
+   "methods": [
+    "ClientSubmitScore",
+    "GetClientLeaderboardV2",
+    "GetLeaderboardTopScores",
+    "GetOptInStatus",
+    "ListFriendLeaderboardEntries",
+    "SendLeaderboardNotifications",
+    "SetOptInStatus"
+   ],
+   "hosts": []
+  },
+  "games.lensmanagement.LensDataManagement": {
+   "methods": [
+    "DeleteAllLensesData",
+    "DeleteLensesData",
+    "ListLensesUsed",
+    "RecordLensUsage"
+   ],
+   "hosts": []
+  },
+  "games.services.Api": {
+   "methods": [
+    "DeleteStorage",
+    "ListStorage",
+    "ReadStorage",
+    "Rpc",
+    "WriteStorage"
+   ],
+   "hosts": []
+  },
+  "games.services.GeoStorage": {
+   "methods": [
+    "BatchReadGeoData",
+    "BatchWriteGeoData",
+    "DeleteGeoData",
+    "QueryGeoData",
+    "ReadGeoData",
+    "ReadPlayerGeoData",
+    "WriteGeoData"
+   ],
+   "hosts": []
+  },
+  "games.services.Realtime": {
+   "methods": [
+    "Stream"
+   ],
+   "hosts": []
+  },
+  "games.services.TurnBasedV2Service": {
+   "methods": [
+    "GetTurnState"
+   ],
+   "hosts": []
+  },
+  "grpc.health.v1.Health": {
+   "methods": [
+    "Watch"
+   ],
+   "hosts": []
+  },
+  "impala.creatormonetization.CreatorMonetizationService": {
+   "methods": [
+    "AcceptPayoutProgramTerm",
+    "GetOnboardingProgress",
+    "IsPayoutOnboardingEligible"
+   ],
+   "hosts": []
+  },
+  "kronospublic.snap.mobile.MobileClientService": {
+   "methods": [
+    "BatchGetEvents",
+    "CreateEvent",
+    "CreateProfileCalendar",
+    "DeleteEvent",
+    "GetEvent",
+    "GetProfileCalendarId",
+    "ListEvents",
+    "ListParticipants",
+    "ListSharedEventsWithPrincipal",
+    "UpdateEvent"
+   ],
+   "hosts": []
+  },
+  "manhattan.Manhattan": {
+   "methods": [
+    "HostShellRequest",
+    "NordicShellRequest",
+    "QcomShellRequest",
+    "StartTelemetryEventListener",
+    "StopTelemetryEventListener"
+   ],
+   "hosts": []
+  },
+  "medialink.MediaLinkService": {
+   "methods": [
+    "DeleteMediaLink",
+    "GetMediaLinkV",
+    "ListMediaLinksForUserP"
+   ],
+   "hosts": []
+  },
+  "merlin.toolbox.MerlinToolboxService": {
+   "methods": [
+    "TranscriptVoiceNoteForChat"
+   ],
+   "hosts": []
+  },
+  "messagingcoreservice.MessagingCoreService": {
+   "methods": [
+    "BatchDeltaSync",
+    "BatchUpdateContentMessages",
+    "ConversationListenHeartbeat",
+    "CreateContentMessage",
+    "CreateConversation",
+    "DeltaSync",
+    "FetchMessagesByID",
+    "FetchQuotedMessagesByIDs",
+    "GetAdConversations",
+    "GetGroups",
+    "GetTopGroups",
+    "GetTopPublicGroupsForUser",
+    "GetTrendingPublicGroups",
+    "JoinPublicGroup",
+    "LeavePublicGroup",
+    "QueryConversationMetadata",
+    "QueryConversations",
+    "QueryMessageWindow",
+    "SendTypingNotification",
+    "SyncConversations",
+    "UpdateContentMessage",
+    "UpdateConversation"
+   ],
+   "hosts": []
+  },
+  "ranking.communityorg.CommunityOrgService": {
+   "methods": [
+    "CreateCommunityGroupChat",
+    "GetCommunityPublicMetadata",
+    "GetSaturnSchoolByOrganizationIdp",
+    "GetSearchTerms",
+    "JoinWaitlistl",
+    "LeaveWaitlist",
+    "ListCommunityGroupChats",
+    "LookupCommunitiesl",
+    "LookupOrganization",
+    "SortCommunityMembers",
+    "SyncWaitlistn"
+   ],
+   "hosts": []
+  },
+  "ranking.serving.frontier.FrontierService": {
+   "methods": [
+    "BatchStoriesForMixedFeed",
+    "StoriesForMixedFeed"
+   ],
+   "hosts": []
+  },
+  "ranking.serving.jaguar.feed.FeedCardService": {
+   "methods": [
+    "BatchGetFeedCardsByOwners"
+   ],
+   "hosts": []
+  },
+  "ranking.storymanagement.PostableContentDestinations": {
+   "methods": [
+    "GetPostableContentDestinations"
+   ],
+   "hosts": []
+  },
+  "ranking.storymanagement.StoryManagementFrontendService": {
+   "methods": [
+    "AddTileToSpotlight",
+    "CreateHighlight",
+    "GetPinnedContent",
+    "PinContent"
+   ],
+   "hosts": []
+  },
+  "ranking.storymanagement.StoryManagementGatewayService": {
+   "methods": [
+    "ContentClientCacheSync"
+   ],
+   "hosts": []
+  },
+  "snap.incentive_campaign.api.IncentiveCampaignGrantService": {
+   "methods": [
+    "GrantReward"
+   ],
+   "hosts": []
+  },
+  "snap.security.ArgosService": {
+   "methods": [
+    "GetTokens"
+   ],
+   "hosts": []
+  },
+  "snap.security.caid.CAIDService": {
+   "methods": [
+    "NotifyCAID"
+   ],
+   "hosts": []
+  },
+  "snap.security.duplex.SecurityDuplexService": {
+   "methods": [
+    "AckHermodEvent",
+    "SubmitHermodClientPayload"
+   ],
+   "hosts": []
+  },
+  "snapchat.abuse.conversationsafety.ConversationSafetyService": {
+   "methods": [
+    "GetConvoSafetyPrompt"
+   ],
+   "hosts": []
+  },
+  "snapchat.abuse.support.AppealService": {
+   "methods": [
+    "CheckExistingOpenAppeal",
+    "SubmitAppeal"
+   ],
+   "hosts": []
+  },
+  "snapchat.abuse.support.ReformSchoolService": {
+   "methods": [
+    "GetQuiz",
+    "ScoreQuiz"
+   ],
+   "hosts": []
+  },
+  "snapchat.abuse.support.ReportService": {
+   "methods": [
+    "SendReport"
+   ],
+   "hosts": []
+  },
+  "snapchat.acquisitionplatform.ApAttributionService": {
+   "methods": [
+    "GetAcquisitionPlatformBillboardFeedPrompts"
+   ],
+   "hosts": []
+  },
+  "snapchat.activation.api.AccountEmailService": {
+   "methods": [
+    "UpdateEmail"
+   ],
+   "hosts": []
+  },
+  "snapchat.activation.api.AuthStatusPersistenceService": {
+   "methods": [
+    "IsEligibleForV2"
+   ],
+   "hosts": []
+  },
+  "snapchat.activation.api.ChangeUsernameService": {
+   "methods": [
+    "ChangeUsername",
+    "GetLatestUsernameChangeDate"
+   ],
+   "hosts": []
+  },
+  "snapchat.activation.api.SuggestUsernameService": {
+   "methods": [
+    "CheckUsername",
+    "SuggestUsername"
+   ],
+   "hosts": []
+  },
+  "snapchat.activation.api.UpdateBirthdateService": {
+   "methods": [
+    "GetAgeVerificationOptions",
+    "UpdateBirthdate",
+    "VerifyAgeAnswerChallenge"
+   ],
+   "hosts": []
+  },
+  "snapchat.aura.api.AuraService": {
+   "methods": [
+    "SyncFriendAstrology",
+    "SyncMyAstrology"
+   ],
+   "hosts": []
+  },
+  "snapchat.auth.passkey.api.external.PasskeyExternalService": {
+   "methods": [
+    "EnrollPasskey",
+    "GetPasskeyEnrollmentOptions",
+    "ListPasskeys",
+    "RevokePasskey"
+   ],
+   "hosts": []
+  },
+  "snapchat.auth.twofa.api.external.TwoFaExternalService": {
+   "methods": [
+    "GetTwoFaSettings"
+   ],
+   "hosts": []
+  },
+  "snapchat.bfs.api.PinBestFriendService": {
+   "methods": [
+    "PinBestFriend",
+    "UnpinBestFriend"
+   ],
+   "hosts": []
+  },
+  "snapchat.billboard.services.api.RankingService": {
+   "methods": [
+    "GetRanking"
+   ],
+   "hosts": []
+  },
+  "snapchat.bitmoji.accounts.v1.Accounts": {
+   "methods": [
+    "UnlinkAccount"
+   ],
+   "hosts": []
+  },
+  "snapchat.bitmoji.avatar.v1.Avatar": {
+   "methods": [
+    "GetBasicAvatarData"
+   ],
+   "hosts": []
+  },
+  "snapchat.bitmoji.fashion.v1.Fashion": {
+   "methods": [
+    "GetDrop",
+    "GetOutfit",
+    "PurchaseIAPItem"
+   ],
+   "hosts": []
+  },
+  "snapchat.bitmoji.fashion.v2.FashionV2": {
+   "methods": [
+    "PurchaseIAPItemV2"
+   ],
+   "hosts": []
+  },
+  "snapchat.bitmoji.profile.v1.SnapchatProfile": {
+   "methods": [
+    "Update2dSelfie",
+    "Update3dProfile"
+   ],
+   "hosts": []
+  },
+  "snapchat.cameos.bloops.BloopsService": {
+   "methods": [
+    "DeleteData",
+    "SetPolicy"
+   ],
+   "hosts": []
+  },
+  "snapchat.cameos.genai.dreams.Service": {
+   "methods": [
+    "Generate"
+   ],
+   "hosts": [
+    "gcp.api.snapchat.com"
+   ]
+  },
+  "snapchat.cameos.genai.identity.Service": {
+   "methods": [
+    "DeleteAll",
+    "GetAll",
+    "InviteFriend",
+    "Upload"
+   ],
+   "hosts": []
+  },
+  "snapchat.cameos.generative_backgrounds.GenerativeBackgroundsService": {
+   "methods": [
+    "Generate8GenerativeBackgroundsService",
+    "GetGeneratedImagesHistory8GenerativeBackgroundsService",
+    "GetSuggestedPrompts",
+    "GetSuggestedPrompts8GenerativeBackgroundsService"
+   ],
+   "hosts": []
+  },
+  "snapchat.cameos.minerva.MinervaService": {
+   "methods": [
+    "GenerateAIFont",
+    "GenerateAISong",
+    "GenerateCaption",
+    "GenerateEnhancedMediaFromPrompt",
+    "GetSuggestedAIFonts",
+    "ProcessMedia"
+   ],
+   "hosts": [
+    "gcp.api.snapchat.com:443"
+   ]
+  },
+  "snapchat.cameos.minerva.RemixStickerService": {
+   "methods": [
+    "ListStyles",
+    "Remix"
+   ],
+   "hosts": []
+  },
+  "snapchat.cdp.cof.CircumstancesService": {
+   "methods": [
+    "getPinnedTargetingProperties",
+    "pinTargetingPropertiesl",
+    "targetingQuery",
+    "unpinTargetingPropertiesp"
+   ],
+   "hosts": []
+  },
+  "snapchat.complianceengine.api.ComplianceEngineService": {
+   "methods": [
+    "AnswerChallenge"
+   ],
+   "hosts": []
+  },
+  "snapchat.content.v2.MediaDeliveryService": {
+   "methods": [
+    "getClientUploadLocations",
+    "getOverwriteLocation",
+    "getUploadLocationsByKey"
+   ],
+   "hosts": []
+  },
+  "snapchat.content.v2.MediaOriginService": {
+   "methods": [
+    "refreshContentReferences"
+   ],
+   "hosts": []
+  },
+  "snapchat.creativetools.compute.ComputeFeedService": {
+   "methods": [
+    "ComputeFeed",
+    "ComputeFeed4"
+   ],
+   "hosts": []
+  },
+  "snapchat.creativetools.customoji.CustomojiService": {
+   "methods": [
+    "Create"
+   ],
+   "hosts": []
+  },
+  "snapchat.creativetools.customsticker.CustomStickerService": {
+   "methods": [
+    "BatchCreateUGCItems",
+    "Create",
+    "CreateShareYoursPrompt",
+    "CreateUGCItem",
+    "Delete",
+    "ListShareYoursStories"
+   ],
+   "hosts": []
+  },
+  "snapchat.creativetools.feed.CreativeToolsFeedsService": {
+   "methods": [
+    "FeedRequest"
+   ],
+   "hosts": []
+  },
+  "snapchat.creativetools.giphy.GiphyService": {
+   "methods": [
+    "GiphySearch",
+    "GiphyTrending"
+   ],
+   "hosts": []
+  },
+  "snapchat.creativetools.items.CreativeToolsItemsService": {
+   "methods": [
+    "Items"
+   ],
+   "hosts": []
+  },
+  "snapchat.creativetools.search.SearchService": {
+   "methods": [
+    "Search"
+   ],
+   "hosts": []
+  },
+  "snapchat.creativetools.userdata.UserDataService": {
+   "methods": [
+    "PutItemsByExternalID",
+    "RemoveItemsByExternalID"
+   ],
+   "hosts": []
+  },
+  "snapchat.fidelius.FideliusIdentityService": {
+   "methods": [
+    "GetFriendKeys",
+    "InitializeDeviceKey",
+    "InitializeWebKey"
+   ],
+   "hosts": []
+  },
+  "snapchat.fidelius.FideliusRecryptService": {
+   "methods": [
+    "AcknowledgeRecrypt",
+    "InitiateRecrypt",
+    "PollRecrypt",
+    "RecryptAssistance"
+   ],
+   "hosts": []
+  },
+  "snapchat.finetuning_service.FinetuningService": {
+   "methods": [
+    "StreamGenerateResults"
+   ],
+   "hosts": []
+  },
+  "snapchat.friending.server.ContactBook": {
+   "methods": [
+    "FullSyncContactBookUpload"
+   ],
+   "hosts": []
+  },
+  "snapchat.friending.server.FriendRequests": {
+   "methods": [
+    "IncomingFriendSync"
+   ],
+   "hosts": []
+  },
+  "snapchat.friending.server.RecentlyActive": {
+   "methods": [
+    "UserRecentlyActive"
+   ],
+   "hosts": []
+  },
+  "snapchat.gateway.Gateway": {
+   "methods": [
+    "Connect"
+   ],
+   "hosts": []
+  },
+  "snapchat.identity.PermissionSettingsMesh": {
+   "methods": [
+    "UpdatePermissionSettings"
+   ],
+   "hosts": []
+  },
+  "snapchat.invite.api.Invite": {
+   "methods": [
+    "CreateDeeplinkWithInvite",
+    "CreateInvite",
+    "DeleteInvitesForResource",
+    "FetchInvite",
+    "JoinInvite"
+   ],
+   "hosts": []
+  },
+  "snapchat.janus.api": {
+   "methods": [
+    "RegistrationService"
+   ],
+   "hosts": []
+  },
+  "snapchat.janus.api.AccountRecoveryService": {
+   "methods": [
+    "AccountRecoveryRequestCode",
+    "AccountRecoveryVerifyCode"
+   ],
+   "hosts": []
+  },
+  "snapchat.janus.api.ChallengeOrchestrationService": {
+   "methods": [
+    "VerifyChallenge"
+   ],
+   "hosts": []
+  },
+  "snapchat.janus.api.LoginService": {
+   "methods": [
+    "AppLogin",
+    "AppLoginAnswerChallenge",
+    "AppLoginAnswerChallenge6appLoginAnswerChallengePath8AcceptLanguageHeaderProvider8acceptLanguageHeaderProvider",
+    "FetchLoginOptions",
+    "LoginWith1TLv1",
+    "LoginWith1TLv3",
+    "LoginWithPassword",
+    "ReactivateAccount",
+    "SendChannelVerificationCode",
+    "SendLoginCode",
+    "SendODLVCode",
+    "SendTwoFACode",
+    "VerifyChannel",
+    "VerifyLoginCode",
+    "VerifyODLV",
+    "VerifyTwoFA"
+   ],
+   "hosts": []
+  },
+  "snapchat.janus.api.RegistrationService": {
+   "methods": [
+    "AppRegisterAnswerChallenge",
+    "AppRegisterAnswerChallenge4appRegisterAnswerChallenge8AcceptLanguageHeaderProvider8acceptLanguageHeaderProvider",
+    "GetPreferredVerificationMethod",
+    "RegisterWithGoogle",
+    "RegisterWithPhoneEmail",
+    "RegisterWithUsernamePassword"
+   ],
+   "hosts": []
+  },
+  "snapchat.lens.activitycenter.ActivityCenter": {
+   "methods": [
+    "GetLensNotifications",
+    "HideNotifications0HideNotificationsRequest2HideNotificationsResponse"
+   ],
+   "hosts": []
+  },
+  "snapchat.lens.activitycenter.ActivityCenterBadgeStatus": {
+   "methods": [
+    "ClearBadgeStatus"
+   ],
+   "hosts": []
+  },
+  "snapchat.lens.inlenscreation.InLensCreationService": {
+   "methods": [
+    "CreateCustomization",
+    "DeleteAllCustomizations",
+    "FavoriteCustomization",
+    "GetCustomizations",
+    "GetCustomizedLenses",
+    "GetNextPromptSections8GetNextPromptSectionsRequest",
+    "GetPromptSections0GetPromptSectionsRequest2GetPromptSectionsResponse",
+    "GetRandomTrendingCustomizationJGetRandomTrendingCustomizationRequestLGetRandomTrendingCustomizationResponse",
+    "GetTrendingCustomizations",
+    "RecordUsedPrompt",
+    "UnfavoriteCustomization"
+   ],
+   "hosts": []
+  },
+  "snapchat.lens.le.LensExplorerService": {
+   "methods": [
+    "LensExplorer"
+   ],
+   "hosts": []
+  },
+  "snapchat.lens.prompt.LensPromptService": {
+   "methods": [
+    "GetPrompts",
+    "SavePrompt"
+   ],
+   "hosts": []
+  },
+  "snapchat.lenses.RemoteApiService": {
+   "methods": [
+    "GetOAuth2Info",
+    "PerformApiCall",
+    "PerformHttpCall",
+    "PerformTokenExchange",
+    "RefreshToken"
+   ],
+   "hosts": []
+  },
+  "snapchat.lenses.lensgator.LensGatorService": {
+   "methods": [
+    "FetchMixerResults"
+   ],
+   "hosts": []
+  },
+  "snapchat.lists.api.Lists": {
+   "methods": [
+    "CreateListStory",
+    "CreateLists",
+    "DeleteLists",
+    "FetchLists",
+    "UpdateLists"
+   ],
+   "hosts": []
+  },
+  "snapchat.local.snapzen.userdata.SnapzenCurrentUserData": {
+   "methods": [
+    "GetFootstepsSummary",
+    "GetHomeAssets",
+    "GetSnapzenCurrentUserData",
+    "PutSnapzenCurrentUserData",
+    "ResetCachedData"
+   ],
+   "hosts": []
+  },
+  "snapchat.local.verrazano.SearchService": {
+   "methods": [
+    "ForwardGeocode"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.MapStyleService": {
+   "methods": [
+    "GetMapStyle"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.SlippyService": {
+   "methods": [],
+   "hosts": [
+    "aws.api.snapchat.com"
+   ]
+  },
+  "snapchat.map.actionmoji.Actionmoji": {
+   "methods": [
+    "GetUserPickedLocations",
+    "UpdateSchoolPermission",
+    "UpdateUserPickedLocations"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.contentfiltering.MapContentFilter": {
+   "methods": [
+    "ReportPlaceSnap"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.eagle.EagleBackend": {
+   "methods": [
+    "InferCurrentLocation",
+    "RemoveAllPlacesVisits",
+    "RemovePlaceVisit"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.garfield.place.Places": {
+   "methods": [
+    "GetData"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.garfield.playlist.Playlist": {
+   "methods": [
+    "GetPlaylist"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.garfield.tiles.Tiles": {
+   "methods": [
+    "GetBatchTile"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.garfield.tray.Tray": {
+   "methods": [
+    "GetItems"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.locationcontext.LocationContext": {
+   "methods": [
+    "GetFriendsIcons",
+    "GetGroupLocationContext",
+    "GetLocationContext"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.mapsearchproxy.MapSearchProxy": {
+   "methods": [
+    "AutoComplete",
+    "Search"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.peliasproxy.PeliasProxy": {
+   "methods": [
+    "PlaceSearch",
+    "ReverseGeocode"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.pins.Pins": {
+   "methods": [
+    "CheckPinTitle",
+    "DeletePin",
+    "GetPins",
+    "SavePin"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.placealerts.familycenter.FamilyCenterPlaceAlerts": {
+   "methods": [
+    "Delete",
+    "GetChildView",
+    "GetParentView",
+    "Save"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.placealerts.friends.FriendsPlaceAlerts": {
+   "methods": [
+    "DeletePlace",
+    "GetFromLocationTray",
+    "GetFromMultiFriendSurface",
+    "GetPlaceAlert",
+    "GetSuggestions",
+    "SavePlace",
+    "Unsubscribe",
+    "UpdateFromLocationTray",
+    "UpdateFromMultiFriendSurfaceFUpdateFromMultiFriendSurfaceRequestHUpdateFromMultiFriendSurfaceResponse"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.slippy.Slippy": {
+   "methods": [
+    "GetLocationPreferencesReminder",
+    "GetShouldPerformAction",
+    "UpdateReaction"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.status.MapStatusServiceExternal": {
+   "methods": [
+    "DeleteUserTravelStatuses"
+   ],
+   "hosts": []
+  },
+  "snapchat.map.valhalla.Valhalla": {
+   "methods": [
+    "GetRoute"
+   ],
+   "hosts": []
+  },
+  "snapchat.maps.device.MapDevice": {
+   "methods": [
+    "IsPrimary",
+    "SetPrimary"
+   ],
+   "hosts": []
+  },
+  "snapchat.maps.footsteps.Footsteps": {
+   "methods": [
+    "ClearFootsteps",
+    "StreamMemories"
+   ],
+   "hosts": []
+  },
+  "snapchat.memories.MemoriesSnapFeedService": {
+   "methods": [
+    "MemoriesSnapFeed"
+   ],
+   "hosts": []
+  },
+  "snapchat.memories.embedding.MemoriesEmbeddingService": {
+   "methods": [
+    "UploadSnapEmbeddings"
+   ],
+   "hosts": []
+  },
+  "snapchat.memories.memdsfacetag.MemoriesFaceTagPreviewService": {
+   "methods": [
+    "FaceTagOptInPreviewMemories"
+   ],
+   "hosts": []
+  },
+  "snapchat.music.music_service.MusicService": {
+   "methods": [
+    "CheckIsAvailable",
+    "GetMusicTrack",
+    "GetMusicTrackLyrics",
+    "GetPickerLayout",
+    "GetPickerLayoutPageSection",
+    "GetTrendingChart",
+    "Transcribe"
+   ],
+   "hosts": []
+  },
+  "snapchat.notif.DeviceStateReceiver": {
+   "methods": [
+    "ReportDeviceState"
+   ],
+   "hosts": []
+  },
+  "snapchat.notification.PushNotificationService": {
+   "methods": [
+    "AckNotification",
+    "GetUndisplayedNotifications"
+   ],
+   "hosts": []
+  },
+  "snapchat.notification.notificationdata.PushNotificationDataRegistryService": {
+   "methods": [
+    "RegisterDevice",
+    "UpdateNotificationSetting"
+   ],
+   "hosts": []
+  },
+  "snapchat.payments.commerce.order.OrderService": {
+   "methods": [
+    "ConfirmOrder",
+    "CreateOrder",
+    "GetOrderHistory",
+    "UpdateOrder"
+   ],
+   "hosts": []
+  },
+  "snapchat.payments.payout.PayoutPaymentService": {
+   "methods": [
+    "GetOnboardingInfo",
+    "SetOnboardingInfo0SetOnboardingInfoRequest2SetOnboardingInfoResponse"
+   ],
+   "hosts": []
+  },
+  "snapchat.perception.asr.AutomatedSpeechRecognition": {
+   "methods": [
+    "TranscribeStream"
+   ],
+   "hosts": []
+  },
+  "snapchat.perception.showcase.screenshop.ScreenshopService": {
+   "methods": [
+    "ShoppabilityVersion",
+    "Shoppable",
+    "Showcase"
+   ],
+   "hosts": [
+    "gcp.api.snapchat.com:443"
+   ]
+  },
+  "snapchat.polls.PollService": {
+   "methods": [
+    "CreatePoll",
+    "GetPoll",
+    "Vote"
+   ],
+   "hosts": []
+  },
+  "snapchat.premiumstories.PremiumStories": {
+   "methods": [
+    "GetPlaybackStory",
+    "GetStory"
+   ],
+   "hosts": []
+  },
+  "snapchat.search.placeservice.SearchService": {
+   "methods": [
+    "Search"
+   ],
+   "hosts": []
+  },
+  "snapchat.search.sendtoranking.SendToRankingService": {
+   "methods": [
+    "GetCandidateFeatures",
+    "GetCandidateFeaturesByContext",
+    "GetSuggestions"
+   ],
+   "hosts": []
+  },
+  "snapchat.snapindex.clientservice.SnapIndexClientService": {
+   "methods": [
+    "GenerateIndex"
+   ],
+   "hosts": []
+  },
+  "snapchat.talk.Mars": {
+   "methods": [
+    "ConversationTransition",
+    "GetStreamer",
+    "SendTalkPushNotification",
+    "UnsubscribeLiveCallUpdates"
+   ],
+   "hosts": []
+  },
+  "snapchat.telephony.api.PhoneEnrollmentService": {
+   "methods": [
+    "ConfirmPhoneNumber",
+    "ReportPhoneVerifyExit",
+    "SetPhoneNumber"
+   ],
+   "hosts": []
+  },
+  "snapchat.unlockables.meta.service.LensesByCreator": {
+   "methods": [
+    "GetLensesByCreator"
+   ],
+   "hosts": []
+  },
+  "snapchat.valis.Valis": {
+   "methods": [
+    "Communicate",
+    "GetFriendClusters",
+    "SendClientUpdate",
+    "StreamClientUpdate"
+   ],
+   "hosts": []
+  },
+  "snapchat.valis.ValisPreferences": {
+   "methods": [
+    "CanRequestLocation",
+    "GetLocRequestStatus",
+    "GetLocationSharingPreferences",
+    "GetMutedFriends",
+    "LocRequestFeedback",
+    "MuteFriend",
+    "SetLocationSharingPreferences",
+    "ShareLocation",
+    "UnmuteFriend"
+   ],
+   "hosts": []
+  },
+  "socialsms.SocialSms": {
+   "methods": [
+    "CreateSocialLink",
+    "DeleteSocialLink",
+    "GetLinkData",
+    "SendSocialSms",
+    "UpdateLink"
+   ],
+   "hosts": []
+  },
+  "subscription.shop.SubscriptionShop": {
+   "methods": [
+    "CheckCreatorSubscriptionProfileUpsellEligibility",
+    "CheckPurchaseToken",
+    "ConsumeSubscription",
+    "GetCreatorProductInformation",
+    "GetCreatorSubscriptionProductsV2",
+    "GetExternalUserID",
+    "GetGiftPlans",
+    "GetGoogleCreatorSubscriptionPurchaseToken",
+    "GetReferralPlan",
+    "ListCreatorProducts",
+    "PostSubscriptionPlanDetails",
+    "PurchaseGift",
+    "PurchaseProduct",
+    "SetSubscriptionForTesting",
+    "Subscribe",
+    "SubscribeCreator",
+    "SyncCreatorSubscriptions",
+    "SyncSnapchatPlusConfig"
+   ],
+   "hosts": [
+    "aws.api.snapchat.com:443"
+   ]
+  },
+  "subscription.streak_restore.StreakRestoreService": {
+   "methods": [
+    "ConsumeFreeStreakRestore",
+    "ConsumeStreakRestoreWithPromo",
+    "GetBulkStreakRestoreProduct",
+    "GetStreakRestoreProduct",
+    "PurchaseBulkStreakRestore",
+    "PurchaseStreakRestore"
+   ],
+   "hosts": [
+    "gcp.api.snapchat.com:443"
+   ]
+  },
+  "tokens.crystalhub.CrystalHub": {
+   "methods": [
+    "GetActivity",
+    "GetCrystalActivitySummary",
+    "StartCashout"
+   ],
+   "hosts": []
+  },
+  "tryon.Endymion": {
+   "methods": [
+    "ApplyTryon",
+    "DeleteAvatarList",
+    "ExtractAvatarAndApplyTryon",
+    "GetAllLensMetadataV2",
+    "GetAvatarList",
+    "GetLensMetadataV2"
+   ],
+   "hosts": []
+  },
+  "url_preview.UrlPreviewService": {
+   "methods": [
+    "GetPreview"
+   ],
+   "hosts": []
+  },
+  "url_reputation.UrlReputationService": {
+   "methods": [
+    "GetReputation",
+    "ReportSender"
+   ],
+   "hosts": []
+  },
+  "voiceml.asr.VoiceMLASR": {
+   "methods": [
+    "RecognizeV2",
+    "StreamingRecognizeV2"
+   ],
+   "hosts": []
+  },
+  "voiceml.qna.VoiceMLQNA": {
+   "methods": [
+    "Answers"
+   ],
+   "hosts": []
+  },
+  "voiceml.tts.TTS": {
+   "methods": [
+    "Synthesize",
+    "SynthesizeBolt"
+   ],
+   "hosts": []
+  }
+ },
+ "rest_endpoints_by_host": {
+  "http://link.snapchat.com": [
+   "/community/onboarding",
+   "/dmd-submission",
+   "/profile/my",
+   "/settings/change_username",
+   "/settings/support",
+   "/third-party-accounts"
+  ],
+  "http://www.snapchat.com": [
+   "/community/onboarding",
+   "/discover",
+   "/dweb-upsell-tray",
+   "/explore",
+   "/family-center",
+   "/lens_explorer",
+   "/profile/my"
+  ],
+  "https://accounts.snapchat.com": [
+   "/accounts/client_native_auth",
+   "/accounts/delete_account",
+   "/accounts/password_reset_request",
+   "/v2/download-my-data"
+  ],
+  "https://adsapi.snapchat.com": [
+   "/v1/creatives/%s/snapcodemetadata_v2"
+  ],
+  "https://adserver.snapads.com": [
+   "/v1/register"
+  ],
+  "https://app-analytics-dev.snapchat.com": [
+   "/analytics/bz"
+  ],
+  "https://app-analytics-v2.snapchat.com": [
+   "/analytics/bz"
+  ],
+  "https://auth.snapchat.com": [
+   "/oauth2/api/hermosa",
+   "/oauth2/api/internal-dev",
+   "/oauth2/api/user.bitmoji.avatar",
+   "/snap_token/api/api-gateway",
+   "/snap_token/api/blizzard",
+   "/snap_token/api/business-accounts",
+   "/snap_token/api/eagle",
+   "/snap_token/api/gtq-unlockables",
+   "/snap_token/api/multi-scope",
+   "/snap_token/api/puppy-cms",
+   "/snap_token/api/snap-connect-login-kit",
+   "/snap_token/api/snap-connect-snap-kit",
+   "/snap_token/api/stories-mixer"
+  ],
+  "https://aws.api.snapchat.com": [
+   "/bq/network_ping",
+   "/context/",
+   "/gallery/redirect",
+   "/manifest/getMapSnap",
+   "/map/",
+   "/map/checkins/rpc/addCheckin",
+   "/map/checkins/rpc/getCheckinOptions",
+   "/map/reversegeo/getLocationAddress",
+   "/map/status/rpc/addViews",
+   "/map/status/rpc/deleteStatus",
+   "/map/status/rpc/getMyStatuses",
+   "/olympus/prop",
+   "/places/getPlacePhotos",
+   "/places/getPlaceRatingsAndReviews",
+   "/places/getPlacesProfile",
+   "/rpc/clearLocationHistory",
+   "/search",
+   "/search/",
+   "/snapchat.notification.PushNotificationService/AckNotification",
+   "/weather/v1/currentConditionAndForecast"
+  ],
+  "https://bolt-gcdn.sc-cdn.net": [
+   "/3/"
+  ],
+  "https://cf-st.sc-cdn.net": [
+   "/3d/render/",
+   "/aps/bolt/",
+   "/bhpc/cf/recovery/android/",
+   "/bhpc/cof/",
+   "/bhpc/cof/ping",
+   "/d/"
+  ],
+  "https://collectibles.snap.com": [
+   "/wallet-connect/phantom"
+  ],
+  "https://europe-west1-gcp.api.snapchat.com": [
+   "/ad_delivery_insights/get_serve_description"
+  ],
+  "https://gcp.api.snapchat.com": [
+   "/ads/s2r/",
+   "/games.api.geostorage/games.services.GeoStorage/BatchReadGeoData",
+   "/games.api.geostorage/games.services.GeoStorage/BatchWriteGeoData",
+   "/games.api.geostorage/games.services.GeoStorage/DeleteGeoData",
+   "/games.api.geostorage/games.services.GeoStorage/QueryGeoData",
+   "/games.api.geostorage/games.services.GeoStorage/ReadGeoData",
+   "/games.api.geostorage/games.services.GeoStorage/ReadPlayerGeoData",
+   "/games.api.geostorage/games.services.GeoStorage/WriteGeoData",
+   "/get/proto/",
+   "/init/",
+   "/perc/pfe/",
+   "/prod/ad/get_ad_topics_preference/v1",
+   "/prod/ad/targeting_proxy/v1",
+   "/prod/ad/update_ad_topics_preference/v1",
+   "/shadow/ad/get_ad_topics_preference/v1",
+   "/shadow/ad/init/v1",
+   "/shadow/ad/update_ad_topics_preference/v1",
+   "/track/"
+  ],
+  "https://gcs.sc-cdn.net": [
+   "/sticker-packs-sc"
+  ],
+  "https://help.snapchat.com": [
+   "/hc/articles/27094560548756",
+   "/hc/articles/7012366118676-How-Snap-Uses-Information-from-the-Camera",
+   "/hc/en-us/articles/17338132910484-Personalization-on-Snapchat",
+   "/hc/en-us/articles/24547077410580-Snap-Map-Privacy-Safety-Reminder",
+   "/hc/sections/5689797575188-My-Location-and-Ghost-Mode"
+  ],
+  "https://link.snapchat.com": [
+   "/community/onboarding",
+   "/plus",
+   "/profile/my",
+   "/settings/birthday",
+   "/settings/phone",
+   "/settings/support",
+   "/third-party-accounts",
+   "/unlock"
+  ],
+  "https://map.snapchat.com": [
+   "/data"
+  ],
+  "https://search-staging.sc-jpl.com": [
+   "/rpc/lensservice",
+   "/rpc/searchservice"
+  ],
+  "https://search.sc-jpl.com": [
+   "/rpc/lensservice",
+   "/rpc/lensservice-staging"
+  ],
+  "https://sks.snapchat.com": [
+   "/registerKey",
+   "/retrieveKey"
+  ],
+  "https://staging-us-central1-gcp.api.snapchat.com": [
+   "/adserver"
+  ],
+  "https://support.snapchat.com": [
+   "/a/safe-browsing",
+   "/a/third-party-integration-data-privacy",
+   "/co/report-copyright",
+   "/co/report-publicity",
+   "/co/report-trademark",
+   "/en-US/article/snap-map-about",
+   "/en-US/i-need-help",
+   "/i-need-help"
+  ],
+  "https://tr.snapchat.com": [
+   "/cm/si",
+   "/v2/wv"
+  ],
+  "https://us-central1-gcp-api.sc-gw-dev.snapchat.com": [
+   "/charms/"
+  ],
+  "https://us-central1-gcp.api.snapchat.com": [
+   "/adserver/v3/get",
+   "/adtracker/v2/track",
+   "/adtracker/v2/track/",
+   "/charms-staging/",
+   "/charms/",
+   "/df-mixer-prod",
+   "/df-spotlight-prod",
+   "/events_batch",
+   "/marker-metadata/markers",
+   "/payments-api-commerce/payment_methods",
+   "/payments-sandbox-commerce/payment_methods",
+   "/prod/ad/init/v1",
+   "/userprofilev2-http/getuserprofilev2",
+   "/web3/mobile/get_wallets",
+   "/web3/mobile/lens_owner",
+   "/web3/mobile/register_wallet",
+   "/web3/mobile/remove_wallet"
+  ],
+  "https://us-east1-aws.api.snapchat.com": [
+   "/account-service",
+   "/highlights",
+   "/insights",
+   "/search-lenses",
+   "/snapchat.creativetools.customstickers.render/render",
+   "/story-reply",
+   "/story-service"
+  ],
+  "https://us-east4-gcp.api.snapchat.com": [
+   "/bq/network_ping"
+  ],
+  "https://usc.adserver.snapads.com": [
+   "/v2/batch_track",
+   "/v2/init"
+  ],
+  "https://values.snap.com": [
+   "/en-GB/privacy/transparency/community-guidelines",
+   "/privacy/ads-privacy",
+   "/privacy/privacy-policy",
+   "/privacy/transparency/australia-transparency-page"
+  ],
+  "https://web3-web.mesh.sc-corp.net": [
+   "/lens/%s"
+  ],
+  "https://www.snap.com": [
+   "/en-US/privacy/your-information/",
+   "/en-US/safety/safety-reporting/",
+   "/privacy/privacy-policy/",
+   "/safety/safety-center",
+   "/terms/",
+   "/terms/custom-creative-tools",
+   "/terms/license-android",
+   "/terms/paid-features",
+   "/terms/spotlight-terms-updates"
+  ],
+  "https://www.snapchat.com": [
+   "/add/",
+   "/commerce/",
+   "/commerce/showcase/",
+   "/community/onboarding",
+   "/discover",
+   "/dweb-upsell-tray",
+   "/explore",
+   "/family-center",
+   "/invite",
+   "/lens_explorer",
+   "/map/address",
+   "/map/drops",
+   "/map/livelocationview",
+   "/map/mapreaction",
+   "/map/place",
+   "/map/systempermissionsettings",
+   "/multiplayer",
+   "/place/",
+   "/plus",
+   "/privacy",
+   "/profile/my",
+   "/topic-chat",
+   "/unlock/"
+  ]
+ }
+}

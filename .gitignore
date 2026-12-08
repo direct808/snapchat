@@ -1,0 +1,18 @@
+# IDE
+.idea/
+
+# Node / TypeScript (ts-api)
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Артефакты сборки (att-app)
+att-app/build/
+*.idsig
+
+# Большой исходный APK
+snapchat-*.apk
+
+# ОС
+Thumbs.db
+.DS_Store
